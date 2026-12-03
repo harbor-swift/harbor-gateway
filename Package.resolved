@@ -1,5 +1,5 @@
 {
-  "originHash" : "6a92daef8d2ecc4e6b63fa7faaef91523ef35213b9a813a8b26f8123c0975c77",
+  "originHash" : "824139984aff90b17da440750291ab5473e9cac6dd3083a85fd732e6e9722574",
   "pins" : [
     {
       "identity" : "async-http-client",
@@ -33,8 +33,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/grpc/grpc-swift-nio-transport.git",
       "state" : {
-        "revision" : "681c0419186ddd723a319f082eea9f46592344ca",
-        "version" : "2.13.2"
+        "revision" : "0895a88fdaaa549548ebab9c6a0571d5d499df5d",
+        "version" : "2.13.3"
       }
     },
     {
@@ -285,8 +285,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/apple/swift-nio.git",
       "state" : {
-        "revision" : "ae78c343cde1fad5aad88f0bf59cc7a91dfec0e5",
-        "version" : "2.105.1"
+        "revision" : "b003027fc38b649a43e9aad77c3d4e4a2c5b6997",
+        "version" : "2.105.2"
       }
     },
     {
