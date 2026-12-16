@@ -1,5 +1,5 @@
 {
-  "originHash" : "6a92daef8d2ecc4e6b63fa7faaef91523ef35213b9a813a8b26f8123c0975c77",
+  "originHash" : "f6498440457da42df3af3dc9844339275a8c9a9f42ea5a8c073fd70335b3b788",
   "pins" : [
     {
       "identity" : "async-http-client",
@@ -33,8 +33,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/grpc/grpc-swift-nio-transport.git",
       "state" : {
-        "revision" : "681c0419186ddd723a319f082eea9f46592344ca",
-        "version" : "2.13.2"
+        "revision" : "0895a88fdaaa549548ebab9c6a0571d5d499df5d",
+        "version" : "2.13.3"
       }
     },
     {
@@ -186,8 +186,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/swift-microservices/swift-authentication-jwt.git",
       "state" : {
-        "revision" : "b0bb2f45ed508eedff24904f2fff0530a4e62027",
-        "version" : "1.1.0"
+        "revision" : "29f744452df4355124a99ac6b8299c45f79f3c1a",
+        "version" : "1.2.0"
       }
     },
     {
@@ -213,8 +213,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/apple/swift-configuration.git",
       "state" : {
-        "revision" : "0b0c23215764302f7db752b079c024fbaff12e62",
-        "version" : "1.5.0"
+        "revision" : "5c071d3a823f0e79f7eed4fe14f5bb8ee91fa669",
+        "version" : "1.6.0"
       }
     },
     {
@@ -267,8 +267,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/apple/swift-log.git",
       "state" : {
-        "revision" : "c7413d967b97aae67c46452bf7645bdb7b200e8e",
-        "version" : "1.17.2"
+        "revision" : "a8e21d20ba39cdcbd148faf0ea78c7c28206449c",
+        "version" : "1.18.0"
       }
     },
     {
@@ -285,8 +285,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/apple/swift-nio.git",
       "state" : {
-        "revision" : "ae78c343cde1fad5aad88f0bf59cc7a91dfec0e5",
-        "version" : "2.105.1"
+        "revision" : "7934ad32eaff7925ae07ec4eb1b06e7cfaabd0c8",
+        "version" : "2.106.0"
       }
     },
     {
@@ -294,8 +294,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/apple/swift-nio-extras.git",
       "state" : {
-        "revision" : "4858e3120f71175373f835181b437116021c4c6e",
-        "version" : "1.35.3"
+        "revision" : "4534b6f4cbe78fb0948613f9c141c7f2542e5664",
+        "version" : "1.35.4"
       }
     },
     {
@@ -402,8 +402,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/apple/swift-protobuf.git",
       "state" : {
-        "revision" : "fed2f76413026cb0ae90999a8c9116949dfe6aa6",
-        "version" : "1.41.0"
+        "revision" : "0c8bd809d31c7322762454fbc2395ce25d1e661f",
+        "version" : "1.43.0"
       }
     },
     {
